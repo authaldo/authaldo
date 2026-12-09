@@ -9,8 +9,8 @@
 
 During my time as part of [Team Spatzenhirn](https://github.com/teamspatzenhirn) of Ulm University, I contributed to Open Source tooling within the ROS ecosystem:
 
-* [RIG Reconfigure](https://github.com/teamspatzenhirn/rig_reconfigure) (built together with [@ottojo](https://github.com/ottjo) as an improvement over rqt_dynamic_reconfigure)
-* [RVIZ plugin for 2D overlays](https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins) (I ported it from ROS 1, [@ottojo](https://github.com/ottjo)  did the packaging and release)
+* [RIG Reconfigure](https://github.com/teamspatzenhirn/rig_reconfigure) (built together with [@ottojo](https://github.com/ottojo) as an improvement over rqt_dynamic_reconfigure)
+* [RVIZ plugin for 2D overlays](https://github.com/teamspatzenhirn/rviz_2d_overlay_plugins) (I ported it from ROS 1, [@ottojo](https://github.com/ottojo)  did the packaging and release)
 
 Besides developing new tools, I also enjoy contributing back to the repositories I am using:
 
